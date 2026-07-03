@@ -1,0 +1,95 @@
+location_id,island,province,city
+L00001,Sumatera,Aceh,Banda Aceh
+L00002,Sumatera,Aceh,Lhokseumawe
+L00003,Sumatera,Aceh,Langsa
+L00004,Sumatera,Aceh,Meulaboh
+L00005,Sumatera,Aceh,Sigli
+L00006,Sumatera,Sumatera Utara,Medan
+L00007,Sumatera,Sumatera Utara,Binjai
+L00008,Sumatera,Sumatera Utara,Pematangsiantar
+L00009,Sumatera,Sumatera Utara,Tebing Tinggi
+L00010,Sumatera,Sumatera Utara,Sibolga
+L00011,Sumatera,Sumatera Barat,Padang
+L00012,Sumatera,Sumatera Barat,Bukittinggi
+L00013,Sumatera,Sumatera Barat,Payakumbuh
+L00014,Sumatera,Sumatera Barat,Solok
+L00015,Sumatera,Sumatera Barat,Pariaman
+L00016,Sumatera,Riau,Pekanbaru
+L00017,Sumatera,Riau,Dumai
+L00018,Sumatera,Riau,Bangkinang
+L00019,Sumatera,Riau,Siak
+L00020,Sumatera,Riau,Bagan Batu
+L00021,Sumatera,Jambi,Jambi
+L00022,Sumatera,Jambi,Sungai Penuh
+L00023,Sumatera,Jambi,Muara Bulian
+L00024,Sumatera,Jambi,Kuala Tungkal
+L00025,Sumatera,Sumatera Selatan,Palembang
+L00026,Sumatera,Sumatera Selatan,Lubuklinggau
+L00027,Sumatera,Sumatera Selatan,Prabumulih
+L00028,Sumatera,Sumatera Selatan,Pagar Alam
+L00029,Sumatera,Lampung,Bandar Lampung
+L00030,Sumatera,Lampung,Metro
+L00031,Sumatera,Lampung,Kotabumi
+L00032,Sumatera,Lampung,Kalianda
+L00033,Jawa,DKI Jakarta,Jakarta Pusat
+L00034,Jawa,DKI Jakarta,Jakarta Barat
+L00035,Jawa,DKI Jakarta,Jakarta Timur
+L00036,Jawa,DKI Jakarta,Jakarta Selatan
+L00037,Jawa,DKI Jakarta,Jakarta Utara
+L00038,Jawa,Jawa Barat,Bandung
+L00039,Jawa,Jawa Barat,Bekasi
+L00040,Jawa,Jawa Barat,Bogor
+L00041,Jawa,Jawa Barat,Depok
+L00042,Jawa,Jawa Barat,Cimahi
+L00043,Jawa,Jawa Barat,Tasikmalaya
+L00044,Jawa,Jawa Barat,Sukabumi
+L00045,Jawa,Jawa Barat,Cirebon
+L00046,Jawa,Jawa Barat,Karawang
+L00047,Jawa,Jawa Barat,Purwakarta
+L00048,Jawa,Jawa Tengah,Semarang
+L00049,Jawa,Jawa Tengah,Solo
+L00050,Jawa,Jawa Tengah,Magelang
+L00051,Jawa,Jawa Tengah,Salatiga
+L00052,Jawa,Jawa Tengah,Purwokerto
+L00053,Jawa,Jawa Tengah,Tegal
+L00054,Jawa,Jawa Tengah,Pekalongan
+L00055,Jawa,DI Yogyakarta,Yogyakarta
+L00056,Jawa,DI Yogyakarta,Sleman
+L00057,Jawa,DI Yogyakarta,Bantul
+L00058,Jawa,Jawa Timur,Surabaya
+L00059,Jawa,Jawa Timur,Malang
+L00060,Jawa,Jawa Timur,Kediri
+L00061,Jawa,Jawa Timur,Madiun
+L00062,Jawa,Jawa Timur,Blitar
+L00063,Jawa,Jawa Timur,Pasuruan
+L00064,Jawa,Jawa Timur,Probolinggo
+L00065,Jawa,Jawa Timur,Jember
+L00066,Jawa,Jawa Timur,Banyuwangi
+L00067,Jawa,Banten,Serang
+L00068,Jawa,Banten,Tangerang
+L00069,Jawa,Banten,Cilegon
+L00070,Jawa,Banten,South Tangerang
+L00071,Kalimantan,Kalimantan Barat,Pontianak
+L00072,Kalimantan,Kalimantan Barat,Singkawang
+L00073,Kalimantan,Kalimantan Tengah,Palangka Raya
+L00074,Kalimantan,Kalimantan Selatan,Banjarmasin
+L00075,Kalimantan,Kalimantan Selatan,Banjarbaru
+L00076,Kalimantan,Kalimantan Timur,Samarinda
+L00077,Kalimantan,Kalimantan Timur,Balikpapan
+L00078,Kalimantan,Kalimantan Timur,Bontang
+L00079,Sulawesi,Sulawesi Selatan,Makassar
+L00080,Sulawesi,Sulawesi Selatan,Parepare
+L00081,Sulawesi,Sulawesi Selatan,Palopo
+L00082,Sulawesi,Sulawesi Utara,Manado
+L00083,Sulawesi,Sulawesi Utara,Bitung
+L00084,Sulawesi,Sulawesi Utara,Tomohon
+L00085,Sulawesi,Sulawesi Tengah,Palu
+L00086,Bali & Nusa Tenggara,Bali,Denpasar
+L00087,Bali & Nusa Tenggara,Bali,Singaraja
+L00088,Bali & Nusa Tenggara,NTB,Mataram
+L00089,Bali & Nusa Tenggara,NTB,Bima
+L00090,Bali & Nusa Tenggara,NTT,Kupang
+L00091,Bali & Nusa Tenggara,NTT,Maumere
+L00092,Papua,Papua,Jayapura
+L00093,Papua,Papua Barat,Manokwari
+L00094,Papua,Papua Barat,Sorong

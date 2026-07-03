@@ -1,0 +1,5 @@
+marketplace_id,marketplace_name,market_share,avg_discount,free_shipping,cod,official_store
+M001,Shopee,45,15,True,True,True
+M002,Tokopedia,30,10,True,True,True
+M003,Lazada,15,12,True,False,True
+M004,Blibli,10,8,False,False,True
